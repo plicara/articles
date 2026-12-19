@@ -1,0 +1,87 @@
+{
+ "vercel": {
+  "source": "https://vercel.com/blog/ai-gateway-production-index-november-2026",
+  "retrieved": "2026-12-11",
+  "quotes": [
+   "AI models now have a half-life of about six weeks.",
+   "In October, about half of teams running at least 10 million tokens a month changed their most-used model. Four in five of those moved to a more recent release, and six in ten moved to a different lab."
+  ]
+ },
+ "openrouter": {
+  "source": "https://openrouter.ai/rankings",
+  "retrieved": "2026-12-11",
+  "period": "week to 10 December 2026, tokens processed",
+  "top": [
+   {
+    "rank": 1,
+    "model": "DeepSeek V4.1 Flash 1017",
+    "author": "deepseek",
+    "tokens_trillions": 69.8,
+    "change_pct": -37
+   },
+   {
+    "rank": 2,
+    "model": "GLM 5.3 Flash",
+    "author": "z-ai",
+    "tokens_trillions": 13.8,
+    "change_pct": 18
+   },
+   {
+    "rank": 3,
+    "model": "DeepSeek V4.1 Flash",
+    "author": "deepseek",
+    "tokens_trillions": 12.6,
+    "change_pct": -5
+   },
+   {
+    "rank": 4,
+    "model": "Claude Opus 5.5",
+    "author": "anthropic",
+    "tokens_trillions": 11.2,
+    "change_pct": 43
+   },
+   {
+    "rank": 5,
+    "model": "GPT-6 Luna",
+    "author": "openai",
+    "tokens_trillions": 8.01,
+    "change_pct": 12
+   },
+   {
+    "rank": 6,
+    "model": "Hy4 flash",
+    "author": "tencent",
+    "tokens_trillions": 7.5,
+    "change_pct": -53
+   },
+   {
+    "rank": 7,
+    "model": "Kimi K3.1 Pro",
+    "author": "moonshotai",
+    "tokens_trillions": 7.41,
+    "change_pct": 65
+   },
+   {
+    "rank": 8,
+    "model": "MiniMax M3.1 Flash",
+    "author": "minimax",
+    "tokens_trillions": 4.47,
+    "change_pct": -8
+   },
+   {
+    "rank": 9,
+    "model": "Nemotron 3 Ultra (free)",
+    "author": "nvidia",
+    "tokens_trillions": 4.3,
+    "change_pct": -3
+   },
+   {
+    "rank": 10,
+    "model": "Muse Ember 1.1 (free)",
+    "author": "meta",
+    "tokens_trillions": 4.25,
+    "change_pct": null
+   }
+  ]
+ }
+}

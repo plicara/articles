@@ -16,3 +16,5 @@ related:
     relationship: published-snapshot-of
   - id: pi-audit-loop
     relationship: published-snapshot-of
+  - id: bitter-lesson
+    relationship: published-snapshot-of

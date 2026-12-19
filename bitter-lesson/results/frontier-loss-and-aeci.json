@@ -1,0 +1,442 @@
+{
+ "source": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+ "retrieved": "2026-12-11",
+ "method": "Values read from the aria-label of each data point in the post's interactive SVG charts (Figures 1 and 2), rendered in headless Chromium.",
+ "notes": [
+  "Each lab measures loss on its own codebase; heights are not comparable across labs.",
+  "AECI is Anthropic's internal version of the Epoch Capabilities Index. Claude models are tested at their best internal settings and OpenAI models at public settings, so the two lines are not like-for-like.",
+  "Claude models are dated at internal release except Claude 1 and Claude 2 (public release)."
+ ],
+ "pretraining_loss": {
+  "anthropic": [
+   {
+    "group": "Released, lowest loss so far",
+    "model": "Claude 1",
+    "loss": 0.313,
+    "date": "Mar 2023"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "Claude 2",
+    "loss": 0.308,
+    "date": "Jul 2023"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "Claude 3 Opus",
+    "loss": 0.295,
+    "date": "Feb 2024"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "3.5 Sonnet",
+    "loss": 0.279,
+    "date": "Jun 2024"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "3.6 Sonnet",
+    "loss": 0.279,
+    "date": "Oct 2024"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "3.7 Sonnet",
+    "loss": 0.279,
+    "date": "Feb 2025"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "Opus 4",
+    "loss": 0.269,
+    "date": "May 2025"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "Opus 4.1",
+    "loss": 0.269,
+    "date": "Jul 2025"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "Opus 4.5",
+    "loss": 0.264,
+    "date": "Nov 2025"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "Opus 4.6",
+    "loss": 0.264,
+    "date": "Jan 2026"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "Mythos Preview",
+    "loss": 0.25,
+    "date": "Apr 2026"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "Fable 5",
+    "loss": 0.25,
+    "date": "Jun 2026"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "Fable 5.1",
+    "loss": 0.248,
+    "date": "Aug 2026"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "Opus 5.5",
+    "loss": 0.243,
+    "date": "Sep 2026"
+   },
+   {
+    "group": "Released, lowest loss so far",
+    "model": "Fable 5.2",
+    "loss": 0.237,
+    "date": "Sep 2026"
+   },
+   {
+    "group": "Other released models",
+    "model": "Sonnet 4.5",
+    "loss": 0.27,
+    "date": "Sep 2025"
+   },
+   {
+    "group": "Other released models",
+    "model": "Opus 4.7",
+    "loss": 0.259,
+    "date": "Apr 2026"
+   },
+   {
+    "group": "Other released models",
+    "model": "Opus 4.8",
+    "loss": 0.258,
+    "date": "May 2026"
+   },
+   {
+    "group": "Other released models",
+    "model": "Opus 5",
+    "loss": 0.255,
+    "date": "Jul 2026"
+   },
+   {
+    "group": "Internal models",
+    "model": "Internal model Aug 2026",
+    "loss": 0.238,
+    "date": "Aug 2026"
+   },
+   {
+    "group": "Internal models",
+    "model": "Internal model Sep 2026",
+    "loss": 0.231,
+    "date": "Sep 2026"
+   },
+   {
+    "group": "Internal models",
+    "model": "Internal model Nov 2026",
+    "loss": 0.225,
+    "date": "Nov 2026"
+   }
+  ],
+  "openai": [
+   {
+    "group": "Released models",
+    "model": "GPT-3.5",
+    "loss": 0.987,
+    "date": "Mar 2022"
+   },
+   {
+    "group": "Released models",
+    "model": "GPT-4",
+    "loss": 0.913,
+    "date": "Mar 2023"
+   },
+   {
+    "group": "Released models",
+    "model": "GPT-4 Turbo",
+    "loss": 0.909,
+    "date": "Nov 2023"
+   },
+   {
+    "group": "Released models",
+    "model": "GPT-4o / o1",
+    "loss": 0.904,
+    "date": "May 2024"
+   },
+   {
+    "group": "Released models",
+    "model": "GPT-4.5",
+    "loss": 0.876,
+    "date": "Feb 2025"
+   },
+   {
+    "group": "Released models",
+    "model": "GPT-4.1 / o3",
+    "loss": 0.902,
+    "date": "Apr 2025"
+   },
+   {
+    "group": "Released models",
+    "model": "GPT-5 / 5.1",
+    "loss": 0.893,
+    "date": "Aug 2025"
+   },
+   {
+    "group": "Released models",
+    "model": "GPT-5.2",
+    "loss": 0.888,
+    "date": "Dec 2025"
+   },
+   {
+    "group": "Released models",
+    "model": "GPT-5.3-Codex / 5.4",
+    "loss": 0.871,
+    "date": "Feb 2026"
+   },
+   {
+    "group": "Released models",
+    "model": "GPT-5.5",
+    "loss": 0.848,
+    "date": "Apr 2026"
+   },
+   {
+    "group": "Released models",
+    "model": "GPT-5.6 Sol",
+    "loss": 0.828,
+    "date": "Jul 2026"
+   },
+   {
+    "group": "Released models",
+    "model": "GPT-6 Astra",
+    "loss": 0.783,
+    "date": "Sep 2026"
+   },
+   {
+    "group": "Released models",
+    "model": "GPT-6.2 Astra",
+    "loss": 0.761,
+    "date": "Nov 2026"
+   },
+   {
+    "group": "Unreleased internal model",
+    "model": "Unreleased model",
+    "loss": 0.732,
+    "date": "Nov 2026"
+   }
+  ]
+ },
+ "aeci": {
+  "anthropic": [
+   {
+    "group": "top released models",
+    "model": "Claude 2",
+    "aeci": 117.0,
+    "date": "Jul 2023"
+   },
+   {
+    "group": "top released models",
+    "model": "Claude 3 Opus",
+    "aeci": 124.2,
+    "date": "Feb 2024"
+   },
+   {
+    "group": "top released models",
+    "model": "3.5 Sonnet",
+    "aeci": 130.0,
+    "date": "Jun 2024"
+   },
+   {
+    "group": "top released models",
+    "model": "3.6 Sonnet",
+    "aeci": 132.9,
+    "date": "Oct 2024"
+   },
+   {
+    "group": "top released models",
+    "model": "3.7 Sonnet",
+    "aeci": 140.5,
+    "date": "Feb 2025"
+   },
+   {
+    "group": "top released models",
+    "model": "Opus 4",
+    "aeci": 143.5,
+    "date": "May 2025"
+   },
+   {
+    "group": "top released models",
+    "model": "Sonnet 4.5",
+    "aeci": 148.0,
+    "date": "Sep 2025"
+   },
+   {
+    "group": "top released models",
+    "model": "Opus 4.5",
+    "aeci": 151.8,
+    "date": "Nov 2025"
+   },
+   {
+    "group": "top released models",
+    "model": "Opus 4.6",
+    "aeci": 157.6,
+    "date": "Jan 2026"
+   },
+   {
+    "group": "top released models",
+    "model": "Opus 4.7",
+    "aeci": 161.1,
+    "date": "Apr 2026"
+   },
+   {
+    "group": "top released models",
+    "model": "Opus 4.8",
+    "aeci": 164.4,
+    "date": "May 2026"
+   },
+   {
+    "group": "top released models",
+    "model": "Fable 5",
+    "aeci": 169.9,
+    "date": "Jun 2026"
+   },
+   {
+    "group": "top released models",
+    "model": "Opus 5",
+    "aeci": 170.7,
+    "date": "Jul 2026"
+   },
+   {
+    "group": "top released models",
+    "model": "Fable 5.1",
+    "aeci": 174.6,
+    "date": "Aug 2026"
+   },
+   {
+    "group": "top released models",
+    "model": "Opus 5.5",
+    "aeci": 177.4,
+    "date": "Sep 2026"
+   },
+   {
+    "group": "top released models",
+    "model": "Fable 5.2",
+    "aeci": 179.4,
+    "date": "Sep 2026"
+   },
+   {
+    "group": "other released models",
+    "model": "Opus 4.1 (no thinking)",
+    "aeci": 139.4,
+    "date": "Jul 2025"
+   },
+   {
+    "group": "other released models",
+    "model": "Mythos Preview",
+    "aeci": 168.0,
+    "date": "Apr 2026"
+   },
+   {
+    "group": "internal models",
+    "model": "Internal model Aug 2026",
+    "aeci": 175.8,
+    "date": "Aug 2026"
+   },
+   {
+    "group": "internal models",
+    "model": "Internal model Sep 2026",
+    "aeci": 181.8,
+    "date": "Sep 2026"
+   },
+   {
+    "group": "internal models",
+    "model": "Internal model Nov 2026",
+    "aeci": 186.3,
+    "date": "Nov 2026"
+   }
+  ],
+  "openai": [
+   {
+    "group": "top released models",
+    "model": "GPT-4",
+    "aeci": 120.2,
+    "date": "Jun 2023"
+   },
+   {
+    "group": "top released models",
+    "model": "GPT-4 Turbo",
+    "aeci": 123.3,
+    "date": "Nov 2023"
+   },
+   {
+    "group": "top released models",
+    "model": "GPT-4o",
+    "aeci": 127.3,
+    "date": "May 2024"
+   },
+   {
+    "group": "top released models",
+    "model": "o1-preview",
+    "aeci": 134.4,
+    "date": "Sep 2024"
+   },
+   {
+    "group": "top released models",
+    "model": "o1",
+    "aeci": 142.5,
+    "date": "Dec 2024"
+   },
+   {
+    "group": "top released models",
+    "model": "o3",
+    "aeci": 148.8,
+    "date": "Apr 2025"
+   },
+   {
+    "group": "top released models",
+    "model": "GPT-5",
+    "aeci": 151.6,
+    "date": "Aug 2025"
+   },
+   {
+    "group": "top released models",
+    "model": "GPT-5.2",
+    "aeci": 156.4,
+    "date": "Dec 2025"
+   },
+   {
+    "group": "top released models",
+    "model": "GPT-5.4",
+    "aeci": 160.2,
+    "date": "Mar 2026"
+   },
+   {
+    "group": "top released models",
+    "model": "GPT-5.5",
+    "aeci": 162.6,
+    "date": "Apr 2026"
+   },
+   {
+    "group": "top released models",
+    "model": "GPT-5.6 Sol",
+    "aeci": 165.8,
+    "date": "Jul 2026"
+   },
+   {
+    "group": "top released models",
+    "model": "GPT-6 Astra",
+    "aeci": 173.6,
+    "date": "Sep 2026"
+   },
+   {
+    "group": "top released models",
+    "model": "GPT-6.2 Astra",
+    "aeci": 176.4,
+    "date": "Nov 2026"
+   }
+  ]
+ }
+}
