@@ -1,7 +1,7 @@
 ---
 title: the bitter lesson is still upon us
 date: 2026-12-19
-summary: In the last few weeks, the two foremost frontier labs in the US published their loss curves, a model edited another model's weights, and a Bash tool in a loop beat the harnesses built around frontier models. I don't think we know where the bottom is, and I think we are building as if we do.
+summary: in the last few weeks, the two foremost frontier labs in the US published their loss curves, a model edited another model's weights, and a Bash tool in a loop beat the harnesses built around frontier models. I don't think we know where the bottom is, and I think we are building as if we do.
 author: Adrian Tame
 author_url: https://adriantj.github.io/
 publisher: plicara labs
@@ -20,7 +20,7 @@ It's worth a small detour into what these numbers mean, because the rest of this
 
 Jakub Pachocki's [*Perplexity and Intelligence*](https://openai.com/index/perplexity-and-intelligence/) came first, on 22 November. It shows OpenAI's cross-entropy loss on a fixed held-out dataset, drawn from its internal codebase, going back to GPT-3.5. Jared Kaplan's [*Measuring model capabilities for pacing the frontier*](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) followed on 4 December and put Anthropic's own curve right next to it.[^pacing] The heights can't be compared across the two labs though because each one measures loss on its own codebase, but the shapes can, and both are still going down (and accelerating!).
 
-[FIG-1: Pretraining loss over time at OpenAI and Anthropic]
+[FIG-1: pretraining loss over time at OpenAI and Anthropic]
 
 Looking at OpenAI's plot, from GPT-3.5 in March 2022 to GPT-5.2 in December 2025 loss fell from 0.987 to 0.888. In the eleven months after that it fell to 0.761 with GPT-6.2 Astra, and the unreleased model OpenAI disclosed sits at 0.732. More happened in 2026 than in the three and a half years before it, and Pachocki says so himself: "On the plot of losses of OpenAI models, you can see a steep acceleration in 2026." Anthropic's curve does the same thing, a little less steeply, from 0.264 for Opus 4.6 in January to 0.237 for Fable 5.2 in September and 0.225 for an internal model in November, which Anthropic says is its most capable internally deployed model.[^charts] Pachocki also lines the loss up with what the models could actually do as it fell:
 
@@ -32,13 +32,13 @@ Looking at OpenAI's plot, from GPT-3.5 in March 2022 to GPT-5.2 in December 2025
 | about 0.76 | Groundbreaking results on open problems in mathematics |
 | about 0.68 to 0.70 | New capabilities, not yet known (a prediction) |
 
-[FIG-9: What showed up as the loss fell]
+[FIG-9: what showed up as the loss fell]
 
 The last row is quite interesting. It is a lab telling us, in a table, that it expects the next stretch of the curve to produce things it can't name yet. In his words: "I don't know what those capabilities will be, and we may not be testing for them today."
 
 Loss and intelligence are different things, and Kaplan's post is mostly about that. Reinforcement learning has added a lot of capability without moving loss much, so Anthropic also published its internal version of the Epoch Capabilities Index, which rolls many benchmarks into one scale. That line has not flattened either, but is moving differently. This could point to post-training being less advanced than pre-training, which makes sense, because that is a newer discipline in the grand scheme of things. It also relies on very different data, the curation of which only started recently.
 
-[FIG-2: Capability index over time at OpenAI and Anthropic]
+[FIG-2: capability index over time at OpenAI and Anthropic]
 
 The point of this entire article really is that the curves are not topping off, and nobody knows where they will. Pachocki lists that as one of the metric's limits under the heading "Unknown floor":
 
@@ -52,7 +52,7 @@ If the models were only getting better at things they could already do, this wou
 
 In November, Rikiya Takehi and collaborators published [*Sparks of Weight-Space Programming*](https://rikiyat.github.io/blog/weight-space-programming/). GPT-6 Astra went into the weights of a small model, Qwen3.5-0.8B, and changed 0.016% of them directly, with no gradient descent and no training run, to fix a failure where the small model kept getting stuck in reasoning loops. Its MATH-500 accuracy went from 7.9% to 48.1%.
 
-[FIG-8: A 0.016% edit to a small model's weights]
+[FIG-8: a 0.016% edit to a small model's weights]
 
 That is a crazy result on its own, and the same edit lifted GSM8K from 13.8% to 67.1% and IFEval from 21.0% to 62.3%. But the chart that really stopped me came from a follow-up, [*Bench the Weights*](https://arxiv.org/abs/2611.37936), which asked whether this was a one-off. The authors gave 19 models 42 problems in which a neural network is broken and has to be repaired. Before September, no model they tested solved more than one of the 42. GPT-6 Astra, released on 3 September, solved 29%, and nothing beat it for two and a half months. Then the November releases arrived: OpenAI went from 29% to 73% with GPT-6.2 Astra, Google from 14% to 29% with Gemini 4 Neon, and Anthropic from 5% to 21% with Fable 5.2.[^dates]
 
@@ -70,9 +70,9 @@ Three months later, the obvious counterargument hit me square in the face. On 1 
 
 Then on 8 December, while I was in the middle of talking this essay through, Anthropic published [*Unhobbling agent harnesses*](https://claude.dev/blog/unhobbling-agent-harnesses/) by Lance Martin, which I found a bit uncanny. It's the same finding from the other side of the table, this time from the lab behind one of the harnesses most of us use, telling developers to take structure out of theirs. Their framing is that Claude getting better "has turned yesterday's best practices into today's anti-patterns", and the list reads like a tour of everything we were all told to do a year or two ago, from verification rituals like "double-check your work" and reviewer agents that check every step to fixed workflows, narrow single-purpose tools, mandatory sub-agents and IMPORTANT and MUST in capital letters. Two examples stood out to me. For Claude Opus 5 and Claude Fable 5, Claude Code removed over 80% of its own system prompt with no measurable loss on its coding evaluations. And in Anthropic's work formalizing Fermat's Last Theorem, a later run swapped a purpose-built coordination platform for git and a SQL database, let an early Fable 5.2 decide how to organize a team of about a thousand agents, and finished faster on a third of the output tokens, which is the Hatchery result again at a much bigger scale.
 
-[FIG-4: What Anthropic took out of its own systems]
+[FIG-4: what Anthropic took out of its own systems]
 
-[FIG-10: What the old advice cost per ticket]
+[FIG-10: what the old advice cost per ticket]
 
 I'd put this line from it next to Sutton's essay:
 
@@ -86,7 +86,7 @@ It's worth being precise about what went away, though. Freehand still runs comma
 
 Freehand's result also reverses for weaker models, which still do better with the prescriptive harness. So, emergent capabilities. Freehand tested this directly: same benchmark, same first-party harness, and only the model changes. In every family, the harness beats Freehand on the smaller model and loses to it on the frontier model, and Hatchery's dreaming results have the same shape.
 
-[FIG-5: The same structure helps weaker models and stops helping stronger ones]
+[FIG-5: the same structure helps weaker models and stops helping stronger ones]
 
 So the scaffolding wasn't stupid; it was right for the models it was built for. Anthropic describes the right amount of structure as a "goldilocks" zone that "changes from model to model", and it now ships audit commands for finding the structure a harness has outgrown, which it promises to keep updating as the models change. That says a lot about how short the shelf life of this kind of engineering is.
 
@@ -102,7 +102,7 @@ I think he's right, and I think it's the best way to understand where specialize
 
 I didn't expect to make that point with OpenRouter. When I started on this essay, I was going to use its token rankings for the opposite argument, the one about foundations of sand that comes in the next section. My memory was that OpenAI was king after Astra, then Claude took the crown back with Opus 5.5, and now it was Gemini with Neon, which would have been a nice story about three labs trading places in a few months. Then I actually went and looked. In the week to 10 December, the most used model on [OpenRouter](https://openrouter.ai/rankings) by a wide margin is DeepSeek V4.1 Flash, a cheap open-weight model, at 69.8 trillion tokens. Claude Opus 5.5 is fourth at 11.2 trillion, about a sixth of that, and Gemini Neon isn't in the top ten at all. (I may have been remembering a narrower slice of the rankings, but the overall picture is the one that matters here.) Honestly, that's a better point than the one I was going to make. It says much less about a race between labs, and a lot about how much real work already runs on models that are cheap and good enough, which is Ben and Satya's side of the argument. Then again, this is one provider, and does not look at the extent of tokens processed by the labs themselves, which I still believe might tell a different story.
 
-[FIG-6: The most used models on OpenRouter this week]
+[FIG-6: the most used models on OpenRouter this week]
 
 For that kind of work we know the shape of the task and what good looks like, so building a scaffold around it is a good idea, because we can make it cheap and reliable and evaluate it properly. In Christensen's terms this is the performance surplus, and specialization earns its keep there.
 
@@ -114,7 +114,7 @@ So behind the frontier the bitter lesson is much less bitter and careful enginee
 
 The model we are building on keeps changing too. Vercel's [November production index](https://vercel.com/blog/ai-gateway-production-index-november-2026) puts a number on it: "AI models now have a half-life of about six weeks." In October, about half of the teams running at least 10 million tokens a month through its gateway changed their most-used model. Four in five of those moved to a newer release, and six in ten moved to a different lab altogether.
 
-[FIG-7: How fast teams change models]
+[FIG-7: how fast teams change models]
 
 A different lab means a different model with its own training data and post-training, so a prompt or a workflow tuned to one of them is tuned to quirks that may not exist six weeks later.
 

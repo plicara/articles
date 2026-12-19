@@ -25,7 +25,7 @@ W = 760
 
 CSS = '''
 .bt-fig { margin: 2.4rem 0; padding: 1.35rem 0; border-top: 1px solid var(--pl-rule); border-bottom: 1px solid var(--pl-rule); }
-.bt-fig .figlabel { display: block; margin-bottom: 1rem; font: .68rem/1.6 var(--pl-font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--pl-text-muted); }
+.bt-fig .figlabel { display: block; margin-bottom: 1rem; font: .68rem/1.6 var(--pl-font-mono); letter-spacing: .08em; text-transform: lowercase; color: var(--pl-text-muted); }
 .bt-scroll { overflow-x: auto; padding-bottom: .25rem; }
 .bt-fig svg { display: block; width: 100%; height: auto; min-width: 600px; }
 .bt-fig text { fill: var(--pl-text); font-family: var(--pl-font-body); font-size: 14px; }
@@ -48,7 +48,7 @@ CSS = '''
 .bt-fig .tile { fill: var(--pl-surface); stroke: var(--pl-rule); }
 .bt-fig figcaption { margin-top: 1rem; color: var(--pl-text-muted); font-size: .9rem; line-height: 1.5; }
 .bt-fig details { margin-top: .8rem; font-size: .85rem; }
-.bt-fig summary { cursor: pointer; font: .7rem var(--pl-font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--pl-text-muted); }
+.bt-fig summary { cursor: pointer; font: .7rem var(--pl-font-mono); letter-spacing: .06em; text-transform: lowercase; color: var(--pl-text-muted); }
 .bt-fig details table { margin: .6rem 0 0; font-size: .85rem; }
 .bt-fig details td, .bt-fig details th { padding: .35rem .5rem; }
 @media (max-width: 600px) { .bt-fig { margin: 1.8rem 0; } }
@@ -114,7 +114,7 @@ def legend(x, y, items):
 def table(headers, rows):
     head = ''.join(f'<th>{ESC(h)}</th>' for h in headers)
     body = ''.join('<tr>' + ''.join(f'<td>{ESC(str(c))}</td>' for c in r) + '</tr>' for r in rows)
-    return f'<details><summary>Data</summary><div class="al-table-scroll"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div></details>'
+    return f'<details><summary>data</summary><div class="al-table-scroll"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div></details>'
 
 
 def figure(n, title, caption, content, height, data):
@@ -199,7 +199,7 @@ def fig_loss():
     caption = ('Pretraining loss over time, redrawn from the values in Figure 1 of Anthropic\'s post, which also reproduces OpenAI\'s curve. '
                'Each lab measures loss on its own codebase, so heights are not comparable between the two panels, only shapes. '
                'Lower is better. OpenAI\'s curve fell further in 2026 than in the previous three and a half years.')
-    return figure(1, 'Pretraining loss over time at Anthropic and OpenAI', caption, ''.join(out), H,
+    return figure(1, 'pretraining loss over time at Anthropic and OpenAI', caption, ''.join(out), H,
                   table(['Lab', 'Model', 'Date', 'Loss', 'Group'], rows))
 
 
@@ -243,7 +243,7 @@ def fig_aeci():
     caption = ('Anthropic\'s internal version of the Epoch Capabilities Index over time, redrawn from Figure 2 of Anthropic\'s post. '
                'Claude models are tested at their best internal settings and OpenAI models at public settings, so the two lines are not like-for-like. '
                'The axis starts at 110. Neither line has flattened.')
-    return figure(2, 'Capability index over time at Anthropic and OpenAI', caption, ''.join(out), H,
+    return figure(2, 'capability index over time at Anthropic and OpenAI', caption, ''.join(out), H,
                   table(['Lab', 'Model', 'Date', 'AECI', 'Group'], rows))
 
 
@@ -303,7 +303,7 @@ def tiles(n, title, caption, items, rows):
 
 def fig_anthropic_tiles():
     src = 'claude.dev, Unhobbling agent harnesses, 8 December 2026'
-    return tiles(4, 'What Anthropic took out of its own systems',
+    return tiles(4, 'what Anthropic took out of its own systems',
                  'Three changes Anthropic describes making to its own systems as models improved. From Lance Martin\'s "Unhobbling agent harnesses".',
                  [('80%+', ['of Claude Code\'s system prompt', 'removed for Opus 5 and Fable 5,', 'with no measurable loss']),
                   ('1/3', ['of the output tokens on the later', 'Fermat run, with git and SQL in', 'place of a coordination platform']),
@@ -340,17 +340,17 @@ def fig_crutch():
         p = next(p for p in fh if p['model'] == name)
         rows_a.append((name, f"{p['family_harness']} · {p['tier']}", round(p['first_party'] - p['freehand'], 1)))
     legend_row = legend(0, 22, [('square', 'f2', 'the structure helps'), ('square', 'f1', 'the structure stops helping or hurts')])
-    a, y = diverging(rows_a, 250, 700, 62, 10, lambda v: f'{v:+.1f}'.replace('-', '\u2212'), 'Agent harnesses (Freehand)',
+    a, y = diverging(rows_a, 250, 700, 62, 10, lambda v: f'{v:+.1f}'.replace('-', '\u2212'), 'agent harnesses (Freehand)',
                      'Lab\'s own harness minus Freehand on Terminal-Bench 4, points')
     order_b = sorted(hy['models'], key=lambda m: m['raw_logs'])
     rows_b = [(m['model'], '', hy['wiki_gain_as_published'][m['model']]) for m in order_b]
-    b, y2 = diverging(rows_b, 250, 700, y + 24, 0.25, lambda v: f'{v:+.3f}'.replace('-', '\u2212'), 'Agent memory (Hatchery)',
+    b, y2 = diverging(rows_b, 250, 700, y + 24, 0.25, lambda v: f'{v:+.3f}'.replace('-', '\u2212'), 'agent memory (Hatchery)',
                       'Gain from adding dreaming to raw logs, mean reward; weakest model first')
     caption = ('Top: the same first-party harness against Freehand\'s minimal one, with only the model changing. Each family\'s harness wins on its smaller model and loses on its frontier model. '
                'Bottom: what offline memory consolidation ("dreaming") adds on top of searchable raw logs, ordered by how well each model does with raw logs alone. '
                'Data from the Freehand project page and Hatchery\'s post.')
     rows = [[n, s, f'{v:+.1f} points'] for n, s, v in rows_a] + [[n, 'Hatchery, CL-Bench database_exploration', f'{v:+.3f} mean reward'] for n, _, v in rows_b]
-    return figure(5, 'The same structure helps weaker models and stops helping stronger ones', caption, legend_row + a + b, y2 - 4,
+    return figure(5, 'the same structure helps weaker models and stops helping stronger ones', caption, legend_row + a + b, y2 - 4,
                   table(['Model', 'Setting', 'Effect of the structure'], rows))
 
 
@@ -370,13 +370,13 @@ def fig_openrouter():
     caption = ('The eight most used models on OpenRouter by tokens processed in the week to 10 December 2026, read from its public rankings page. '
                'Cheap open-weight models lead by a wide margin; Claude Opus 5.5 is the top frontier model, in fourth place.')
     rows = [[m['rank'], m['model'], m['author'], f"{m['tokens_trillions']}T", '' if m['change_pct'] is None else f"{m['change_pct']:+d}%"] for m in load('model-churn.json')['openrouter']['top']]
-    return figure(6, 'The most used models on OpenRouter this week', caption, ''.join(out), H,
+    return figure(6, 'the most used models on OpenRouter this week', caption, ''.join(out), H,
                   table(['Rank', 'Model', 'Author', 'Tokens', 'Change on previous week'], rows))
 
 
 def fig_vercel():
     src = 'Vercel, AI Gateway production index, November 2026'
-    return tiles(7, 'How fast teams change models',
+    return tiles(7, 'how fast teams change models',
                  'From Vercel\'s November production index of traffic through its AI Gateway. Teams are those running at least 10 million tokens a month.',
                  [('~6 weeks', ['usage half-life of an AI model:', 'labs are only as good as', 'their latest model']),
                   ('~1 in 2', ['teams changed their most-used', 'model in October']),
@@ -406,7 +406,7 @@ def fig_weights():
         rows.append([b['benchmark'], f"{b['base_pct']}%", f"{b['edited_pct']}%"])
     caption = ('Sparks of Weight-Space Programming: GPT-6 Astra changed 131,072 of the 0.8 billion weights in Qwen3.5-0.8B (0.016%) directly, with no gradient descent and no training run. '
                'The edit was built to stop reasoning loops, and the small model improved on all three benchmarks the post reports in its table. Values from the post\'s Experiment 8, after 50 forward passes.')
-    return figure(8, 'A 0.016% edit to a small model\'s weights', caption, ''.join(out), H,
+    return figure(8, 'a 0.016% edit to a small model\'s weights', caption, ''.join(out), H,
                   table(['Benchmark', 'Base model', 'After the edit'], rows))
 
 
@@ -444,7 +444,7 @@ def fig_ladder():
         out.append(t(x + (-4 if anchor == 'end' else 4 if anchor == 'start' else 0), axis + 56, f"{p['model']} {p['loss']:.3f}", '', anchor))
     caption = ('What Pachocki says showed up at each level of OpenAI\'s pretraining loss, from \"Perplexity and Intelligence\" (22 November 2026), with three of OpenAI\'s own models placed on the same axis from Anthropic\'s Figure 1. '
                'The shaded band is a prediction, not an observation: he writes that he does not know what those capabilities will be.')
-    return figure(9, 'What showed up as the loss fell', caption, ''.join(out), H,
+    return figure(9, 'what showed up as the loss fell', caption, ''.join(out), H,
                   table(['Log-perplexity', 'What showed up'], rows + [[f"{next(p for p in d if p['model'] == n)['loss']:.3f}", n] for n, _, _, _ in models]))
 
 
@@ -468,7 +468,7 @@ def fig_costs():
         rows.append([p['pattern'], f"{p['without_cents']:.2f}", f"{p['with_cents']:.2f}", f"+{p['pct']}%"])
     caption = ('What four of the instructions Anthropic now tells developers to drop cost per ticket, as reported in \"Unhobbling agent harnesses\". '
                'These come from a small toy benchmark in which Anthropic planted the anti-patterns itself, and it describes them as illustrative, so read the direction, not the sizes.')
-    return figure(10, 'What the old advice cost per ticket', caption, ''.join(out), H,
+    return figure(10, 'what the old advice cost per ticket', caption, ''.join(out), H,
                   table(['Instruction', 'Without (cents)', 'With (cents)', 'Increase'], rows))
 
 
