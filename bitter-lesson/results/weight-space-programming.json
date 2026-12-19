@@ -1,0 +1,13 @@
+{
+  "source": "https://rikiyat.github.io/blog/weight-space-programming/",
+  "retrieved": "2026-12-19",
+  "method": "Experiment 8 of Takehi, Teoh, Zhang and Khattab (MIT CSAIL), 'Sparks of Weight-Space Programming', published 2 November 2026. GPT-6 Astra edited Qwen3.5-0.8B (thinking on) by subtracting one direction from 64 output columns in each MLP of layers 15 and 19: 131,072 weights, 0.016% of the model. Scores are the post's table values, base model against the edited model after 50 forward passes. Read from the page text on 19 December 2026.",
+  "weights_changed": 131072,
+  "weights_changed_pct": 0.016,
+  "benchmarks": [
+    {"benchmark": "MATH-500", "base_pct": 7.9, "edited_pct": 48.1},
+    {"benchmark": "GSM8K", "base_pct": 13.8, "edited_pct": 67.1},
+    {"benchmark": "IFEval", "base_pct": 21.0, "edited_pct": 62.3}
+  ],
+  "token_limit_hits_math500_pct": {"base": 93.0, "edited_50_passes": 33.1}
+}

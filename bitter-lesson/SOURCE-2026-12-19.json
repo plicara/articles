@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "project": "bitter-lesson",
+  "repository": "https://github.com/plicara/articles-workbench.git",
+  "revision": "482b0b9e2893452ad30f996b0c196e53bcfcc389",
+  "files": [
+    {
+      "source": "bitter-lesson/README.md",
+      "destination": "README.md",
+      "sha256": "f4b01567b4e1a403563980e599113a8b6207ae1f3c1bca1960f2e851787e0a10"
+    },
+    {
+      "source": "bitter-lesson/01-bitter-lesson-still-upon-us/article.md",
+      "destination": "01-bitter-lesson-still-upon-us/article.md",
+      "sha256": "bb096d365fa60dfb9f3464aea43dcf5dc9c0308d4dd1ac191bde9762f68d4cfc"
+    },
+    {
+      "source": "bitter-lesson/01-bitter-lesson-still-upon-us/article.site.md",
+      "destination": "01-bitter-lesson-still-upon-us/article.site.md",
+      "sha256": "167994c7163d9a6999b132d82675bc82e5903e66312d43e86524f0da499cae31"
+    },
+    {
+      "source": "bitter-lesson/scripts/build_article.py",
+      "destination": "scripts/build_article.py",
+      "sha256": "ca86886e91b5918e4bda994109c5b50baf7a26f6d709242455c74fcd957aa0a3"
+    },
+    {
+      "source": "bitter-lesson/results/bench-the-weights.json",
+      "destination": "results/bench-the-weights.json",
+      "sha256": "40474ec1134de7a8b3718930202188bb3b0e4f713ef50ff67fbb7833b4491b04"
+    },
+    {
+      "source": "bitter-lesson/results/freehand-crutch-to-cage.json",
+      "destination": "results/freehand-crutch-to-cage.json",
+      "sha256": "98a9703278b45de58c52d781142fb3d597397b29aca3bd6a0c675c807c313049"
+    },
+    {
+      "source": "bitter-lesson/results/frontier-loss-and-aeci.json",
+      "destination": "results/frontier-loss-and-aeci.json",
+      "sha256": "d75eccb60d624bc2d30c067fe5e69c51bf04b6ce3cb63c5e25be1a64acfa62e6"
+    },
+    {
+      "source": "bitter-lesson/results/hatchery-dreaming.json",
+      "destination": "results/hatchery-dreaming.json",
+      "sha256": "e9bc4b978c65c522a3ffb352466b84867a5d99d18ea5b2db1842f9fef05f0e9c"
+    },
+    {
+      "source": "bitter-lesson/results/model-churn.json",
+      "destination": "results/model-churn.json",
+      "sha256": "b64a8e52f413d90ef50f3cc043b66f07a90432b78a846418a5be76173f885f40"
+    },
+    {
+      "source": "bitter-lesson/results/weight-space-programming.json",
+      "destination": "results/weight-space-programming.json",
+      "sha256": "a1f200b8bd0b27326d4091ede2ac48a12b5aea64f2828bc68553779e2f1d661f"
+    },
+    {
+      "source": "bitter-lesson/results/harness-cost-per-ticket.json",
+      "destination": "results/harness-cost-per-ticket.json",
+      "sha256": "ce51bd50fd389ed8187ea0571d1147aacbb10cc987127075e5c0e276e7adf3fb"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+ "source": "https://arxiv.org/abs/2611.37936",
+ "html": "https://arxiv.org/html/2611.37936v1",
+ "retrieved": "2026-12-11",
+ "method": "Copied from the paper's results table (solved = share of the 42 problems with at least 75% recovery, mean of two seeds) and its release-date table.",
+ "models": [
+  {
+   "model": "Claude Opus 5",
+   "provider": "Anthropic",
+   "harness": "Claude Code",
+   "released": "2026-07-24",
+   "solved_pct": 1.2,
+   "recovery_pct": 16.7
+  },
+  {
+   "model": "DeepSeek V4 Pro",
+   "provider": "DeepSeek",
+   "harness": "Codex",
+   "released": "2026-08-13",
+   "solved_pct": 0.0,
+   "recovery_pct": 8.3
+  },
+  {
+   "model": "GLM-5.3",
+   "provider": "Zhipu",
+   "harness": "Codex",
+   "released": "2026-08-14",
+   "solved_pct": 0.0,
+   "recovery_pct": 11.0
+  },
+  {
+   "model": "Gemini 3.8 Flash",
+   "provider": "Google",
+   "harness": "Antigravity",
+   "released": "2026-09-02",
+   "solved_pct": 0.0,
+   "recovery_pct": 6.0
+  },
+  {
+   "model": "GPT-6 Astra",
+   "provider": "OpenAI",
+   "harness": "Codex",
+   "released": "2026-09-03",
+   "solved_pct": 28.6,
+   "recovery_pct": 38.0
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "provider": "Anthropic",
+   "harness": "Claude Code",
+   "released": "2026-09-22",
+   "solved_pct": 4.8,
+   "recovery_pct": 16.0
+  },
+  {
+   "model": "GPT-6 Luna",
+   "provider": "OpenAI",
+   "harness": "Codex",
+   "released": "2026-09-22",
+   "solved_pct": 0.0,
+   "recovery_pct": 9.8
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "provider": "Anthropic",
+   "harness": "Claude Code",
+   "released": "2026-09-28",
+   "solved_pct": 3.6,
+   "recovery_pct": 20.4
+  },
+  {
+   "model": "GPT-6.1 Sol",
+   "provider": "OpenAI",
+   "harness": "Codex",
+   "released": "2026-09-29",
+   "solved_pct": 21.4,
+   "recovery_pct": 30.7
+  },
+  {
+   "model": "Mistral Large 4",
+   "provider": "Mistral AI",
+   "harness": "Codex",
+   "released": "2026-10-06",
+   "solved_pct": 0.0,
+   "recovery_pct": 3.9
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "provider": "Anthropic",
+   "harness": "Claude Code",
+   "released": "2026-10-07",
+   "solved_pct": 0.0,
+   "recovery_pct": 9.3
+  },
+  {
+   "model": "GPT-6.1 Terra",
+   "provider": "OpenAI",
+   "harness": "Codex",
+   "released": "2026-10-26",
+   "solved_pct": 21.4,
+   "recovery_pct": 35.9
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "provider": "Google",
+   "harness": "Antigravity",
+   "released": "2026-10-28",
+   "solved_pct": 14.3,
+   "recovery_pct": 20.0
+  },
+  {
+   "model": "Claude Fable 5.2",
+   "provider": "Anthropic",
+   "harness": "Claude Code",
+   "released": "2026-11-09",
+   "solved_pct": 21.4,
+   "recovery_pct": 33.1
+  },
+  {
+   "model": "Qwen4 Max",
+   "provider": "Alibaba",
+   "harness": "Codex",
+   "released": "2026-11-11",
+   "solved_pct": 1.2,
+   "recovery_pct": 10.0
+  },
+  {
+   "model": "Gemini 4 Hydrogen",
+   "provider": "Google",
+   "harness": "Antigravity",
+   "released": "2026-11-12",
+   "solved_pct": 15.5,
+   "recovery_pct": 28.8
+  },
+  {
+   "model": "GPT-6.2 Astra",
+   "provider": "OpenAI",
+   "harness": "Codex",
+   "released": "2026-11-17",
+   "solved_pct": 72.6,
+   "recovery_pct": 80.0
+  },
+  {
+   "model": "GPT-6.2 Sol",
+   "provider": "OpenAI",
+   "harness": "Codex",
+   "released": "2026-11-17",
+   "solved_pct": 34.5,
+   "recovery_pct": 49.0
+  },
+  {
+   "model": "Gemini 4 Neon",
+   "provider": "Google",
+   "harness": "Antigravity",
+   "released": "2026-11-18",
+   "solved_pct": 28.6,
+   "recovery_pct": 27.7
+  }
+ ]
+}

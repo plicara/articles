@@ -1,0 +1,11 @@
+{
+  "source": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+  "retrieved": "2026-12-19",
+  "method": "Cost per ticket in US cents, without and with each anti-pattern, copied from the bar values of Figures 2, 3, 6 and 9 of Lance Martin's 'Unhobbling agent harnesses' (8 December 2026). Toy support-desk benchmark; the verification-ritual figure covers 44 tickets and the others do not state a size. Anthropic planted the anti-patterns itself and calls the results illustrative. Percentages are the post's own (about 23, 89, 55 and 11).",
+  "patterns": [
+    {"pattern": "Verification ritual", "without_cents": 1.59, "with_cents": 1.95, "pct": 23},
+    {"pattern": "Reviewer on every tool call", "without_cents": 1.81, "with_cents": 3.42, "pct": 89},
+    {"pattern": "Mandatory delegation", "without_cents": 1.63, "with_cents": 2.52, "pct": 55},
+    {"pattern": "\"Be extra careful\" booster", "without_cents": 1.59, "with_cents": 1.77, "pct": 11}
+  ]
+}

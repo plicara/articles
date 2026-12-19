@@ -1,0 +1,54 @@
+{
+ "source": "https://microsoft.github.io/FreeHand/",
+ "retrieved": "2026-12-11",
+ "method": "Copied from the project page's \"From crutch to cage, measured\" chart: Terminal-Bench 4 score (%), mean of 5 rounds, each family's first-party harness against Freehand with only the model changed.",
+ "headline": {
+  "settings": 11,
+  "mean_points_vs_first_party": 5.1,
+  "mean_cost_vs_first_party_pct": -45
+ },
+ "pairs": [
+  {
+   "family_harness": "Codex",
+   "model": "GPT-6 Sol",
+   "tier": "lower-tier",
+   "first_party": 34.9,
+   "freehand": 29.2
+  },
+  {
+   "family_harness": "Codex",
+   "model": "GPT-6-astra",
+   "tier": "frontier",
+   "first_party": 54.6,
+   "freehand": 57.1
+  },
+  {
+   "family_harness": "Claude Code",
+   "model": "Claude Sonnet 5.5",
+   "tier": "lower-tier",
+   "first_party": 41.6,
+   "freehand": 34.9
+  },
+  {
+   "family_harness": "Claude Code",
+   "model": "Claude Opus 5.5",
+   "tier": "frontier",
+   "first_party": 54.9,
+   "freehand": 61.9
+  },
+  {
+   "family_harness": "DeepSeek Harness",
+   "model": "DeepSeek V4.1 Flash",
+   "tier": "lower-tier",
+   "first_party": 28.9,
+   "freehand": 23.8
+  },
+  {
+   "family_harness": "Gemini CLI",
+   "model": "Gemini 4 Carbon",
+   "tier": "frontier",
+   "first_party": 49.5,
+   "freehand": 57.1
+  }
+ ]
+}

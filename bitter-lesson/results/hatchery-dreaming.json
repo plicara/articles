@@ -1,0 +1,51 @@
+{
+ "source": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+ "retrieved": "2026-12-11",
+ "method": "Copied from the post's chart \"Dreaming adds no gain over logs on strong models\": Continual Learning Bench database_exploration suite, 40 SQL episodes, mean reward over 5 runs (3 for Sonnet 5.5 raw logs).",
+ "models": [
+  {
+   "model": "Opus 5.5",
+   "stateless": 0.422,
+   "raw_logs": 0.768,
+   "raw_logs_plus_wiki": 0.757
+  },
+  {
+   "model": "GPT-6.1 Terra",
+   "stateless": 0.282,
+   "raw_logs": 0.727,
+   "raw_logs_plus_wiki": 0.723
+  },
+  {
+   "model": "GPT-6.1 Sol",
+   "stateless": 0.368,
+   "raw_logs": 0.676,
+   "raw_logs_plus_wiki": 0.715
+  },
+  {
+   "model": "GPT-6 Luna",
+   "stateless": 0.197,
+   "raw_logs": 0.442,
+   "raw_logs_plus_wiki": 0.56
+  },
+  {
+   "model": "Sonnet 5.5",
+   "stateless": 0.35,
+   "raw_logs": 0.407,
+   "raw_logs_plus_wiki": 0.634
+  },
+  {
+   "model": "Haiku 5.5",
+   "stateless": 0.216,
+   "raw_logs": 0.293,
+   "raw_logs_plus_wiki": 0.427
+  }
+ ],
+ "wiki_gain_as_published": {
+  "Opus 5.5": -0.011,
+  "GPT-6.1 Terra": -0.004,
+  "GPT-6.1 Sol": 0.039,
+  "GPT-6 Luna": 0.118,
+  "Sonnet 5.5": 0.227,
+  "Haiku 5.5": 0.134
+ }
+}
