@@ -223,6 +223,8 @@ Ben Thompson could also simply be right about more of the market than I think. I
 Calling all of this engineering pointless would be overextending; its shelf life is just very short, and the bitter lesson keeps cutting it shorter. Generality pays off right now precisely because we don't know where this is going, since it's the one bet that improves along with the model underneath it. Investing heavily in specialized systems at the frontier, the way we would in a mature industry with a normal technology, is close to pointless until we know more, or until we see the bottom, which might never even come.
 
 
+Discussion of this essay is on [Hacker News](https://news.ycombinator.com/item?id=51017768).
+
 
 [^pacing]: Both posts are mostly about something else. Pachocki proposes that labs agree on "common limits", measured partly by loss, that they would commit not to cross until their ability to understand and monitor AI behavior reaches a particular milestone. Kaplan's reply welcomes the data and argues that loss is a weak basis for such a limit: it misses what reinforcement learning adds, and it is "easy to game or Goodhart". It's an interesting debate, and Ben Thompson [took the other side of it](https://stratechery.com/2026/frontier-overhangs/) in September. For this essay I only need the curves.
 

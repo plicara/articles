@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "bitter-lesson",
   "repository": "https://github.com/plicara/articles-workbench.git",
-  "revision": "19ba93e7575bd648c53192938f4d74b247044749",
+  "revision": "c66bdd8a31d89bc066e5bf8c0759a23bcb60e475",
   "files": [
     {
       "source": "bitter-lesson/README.md",
@@ -12,12 +12,12 @@
     {
       "source": "bitter-lesson/01-bitter-lesson-still-upon-us/article.md",
       "destination": "01-bitter-lesson-still-upon-us/article.md",
-      "sha256": "31c4dc7bf808d02bd1cea02d60c50ec87f41bfbf6eb0dbac676f7b5ebb00047b"
+      "sha256": "353ae3665cfafc3410b64fc3ae382bdb255c7eac749302c2a807913f84af224a"
     },
     {
       "source": "bitter-lesson/01-bitter-lesson-still-upon-us/article.site.md",
       "destination": "01-bitter-lesson-still-upon-us/article.site.md",
-      "sha256": "f77e1678f2a70ddc8b5fcd8ce75af06e327eca3660d2d17dee2fbb73bd15660c"
+      "sha256": "de5006e30f3da534bab784be9b50a7f112f194d22d45cc61d91fea0968c1f550"
     },
     {
       "source": "bitter-lesson/scripts/build_article.py",
